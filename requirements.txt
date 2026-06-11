@@ -1,0 +1,12 @@
+pyais
+geodatasets
+geopandas
+pyproj
+haversine
+scikit-learn
+joblib
+pandas
+numpy
+shapely
+psutil
+tqdm
